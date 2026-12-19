@@ -2,7 +2,7 @@ class TbUnread < Formula
   desc "Menu-bar mail light for Thunderbird (helper for the Unread Menu Bar add-on)"
   homepage "https://github.com/drsjb80/tb-unread"
   url "https://github.com/drsjb80/tb-unread/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "REPLACE_WITH_SHA256_OF_THE_RELEASE_TARBALL"
+  sha256 "07d487b0f9607b85723dec89c6bb0599503b39f444ce52667f4508cac67ab638"
   license "MIT"
 
   # The package uses Swift 6 tools, which ship with macOS 14's Command Line Tools.
