@@ -14,7 +14,8 @@ tb-unread-setup
 ```
 
 Then install the add-on from addons.thunderbird.net and switch on
-**Thunderbird** in **System Settings → Menu Bar → Allow in the Menu Bar**.
+**tb-unread** (it may be listed as **Thunderbird**) in **System Settings →
+Menu Bar → Allow in the Menu Bar**.
 
 Homebrew builds the helper from source on your Mac, so it needs no Apple
 signing or notarization.

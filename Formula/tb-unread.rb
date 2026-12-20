@@ -34,7 +34,8 @@ class TbUnread < Formula
         tb-unread-setup
 
       Then install the "Unread Menu Bar" add-on from addons.thunderbird.net, and
-      switch on Thunderbird in System Settings > Menu Bar > Allow in the Menu Bar.
+      switch on tb-unread (it may be listed as Thunderbird) in
+      System Settings > Menu Bar > Allow in the Menu Bar.
 
       Before uninstalling this formula, run:
         tb-unread-setup --uninstall
